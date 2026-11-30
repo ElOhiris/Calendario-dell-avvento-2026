@@ -19,7 +19,7 @@ const GIORNI = {
   1: {
     titolo: "Si comincia!",
     immagine: "img/giorni/01.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/TDB297xGkV0",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Erano tanti i titoli con cui avrei voluto aprire questo calendario dell’avvento, ma nel momento in cui ho deciso che avrei fatto tutto il calendario di copie fisiche c’era un titolo solo che persisteva nella mia mente: Tarzan per PS1.",
 
