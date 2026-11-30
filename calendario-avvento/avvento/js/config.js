@@ -40,7 +40,7 @@ const GIORNI = {
   2: {
     titolo: "Secondo giorno, un novo mondo!",
     immagine: "img/giorni/02.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/67m3eVucVGM",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Lo devo confessare, questo gioco non è stato in lista fino a due giorni prima della registrazione. Al suo posto ci sarebbe dovuto essere un altro titolo davvero iconico per quegli anni (non lo spoilero, non si sa mai che l’anno prossimo lo riesca a trovare), quindi quando sono andata a cercare videogiochi ps1 ho trovato Il pianeta del tesoro e l’ho provato subito assieme a voi.",
 
@@ -60,7 +60,7 @@ const GIORNI = {
   3: {
     titolo: "Si comincia!",
     immagine: "img/giorni/03.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/ugE90IcDdTk",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
       "Ogni riga di questa lista diventa un paragrafo."
