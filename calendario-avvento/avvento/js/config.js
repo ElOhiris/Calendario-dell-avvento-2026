@@ -62,8 +62,17 @@ const GIORNI = {
     immagine: "img/giorni/03.jpg",
     video: "https://youtu.be/ugE90IcDdTk",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Questo titolo non è solo un pilastro dei giochi per nintendo ds, ma è nei cuori di tutti, o almeo tutti quelli che sognavano un amico a quattro zampe e non gli è mai stato donato. Mi ricordo che giocavo ore con il mio golden retiver Nutella (i miei cuccioli avevano rigorosamente nomi di cibo), i sabati pomeriggio a portarlo a spasso e quando si andava da qualche parte con la mia famiglia, ovviamente il nintendo ds veniva con me e i viaggi in macchina si trasformavano in corse al parco, coccole e bagni super insaponati, mentre mio padre guidava e probabilmente si chiedeva perchè urlassi ogni due minuti “Nutella vieni qui!”.",
+
+"Per mia fortuna non era un gioco con una fine e quindi l’unica cosa che mi faceva accendere il nintendo Ds era per vedere come stavano i cuccioli, negli anni ‘90 c’era il tamagochi, noi avevamo nintendogs, quindi era ovvio che un titolo così importante per me doveva finire nei gamemas.",
+
+"Qui la vita è semplice, bisogna prendersi cura di un cucciolo di cane, preoccuparsi di nutrirlo, portarlo a spasso, tenerlo pulito e farlo giocare. La particolarià di questo gioco è l’interazione che c’è tra te e il gioco, sfruttando ogni tecnologia della console. Infatti il nintendo ti permetteva di avere doppio schermo di cui quello inferiore tattile e il microfono, in questo modo potevi chiamare il tuo cuccilo, coccolarlo e sparargli le bolle di sapone grazie prorpio allo sfruttamento dell’inera console.",
+
+"Spero che questo viaggio vi stia piacendo e che possiate trovare il prossimo videogioco da mettere in wish list, se ancora non lo avete trovato.",
+
+"Grazie e buoni gamemas!",
+
+"Nintendogs: 2005 - simulatore di vita - piattaforme: nintendo DS - sviluppato e pubblicato da Nintendo."
     ]
   },
   4: {
