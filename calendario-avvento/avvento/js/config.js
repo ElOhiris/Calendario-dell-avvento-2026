@@ -78,7 +78,7 @@ const GIORNI = {
   4: {
     titolo: "Si comincia!",
     immagine: "img/giorni/04.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/x56w14G2C7w?si=jkJNCXAFjAe-0IcL",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
       "Ogni riga di questa lista diventa un paragrafo."
