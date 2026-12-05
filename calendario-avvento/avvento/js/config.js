@@ -58,7 +58,7 @@ const GIORNI = {
     ]
   },
   3: {
-    titolo: "Si comincia!",
+    titolo: "Entriamo nel mondo Nintendo con i nostri cuccioli",
     immagine: "img/giorni/03.jpg",
     video: "https://youtu.be/ugE90IcDdTk",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
@@ -76,21 +76,40 @@ const GIORNI = {
     ]
   },
   4: {
-    titolo: "Si comincia!",
+    titolo: "La prima chicca di quest'anno: Pokemon Platino",
     immagine: "img/giorni/04.jpg",
     video: "https://youtu.be/x56w14G2C7w?si=jkJNCXAFjAe-0IcL",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
-    ]
+      "A questo punto mi immagino che molti di voi stiano esultando visto che ho messo un gioco di Pokemon, e direi anche che gioco! Ma tocca un’altra confessione, ovvero che non ho mai giocato un gioco di pokemon, o meglio non ho mai giocato più di un paio d’ore a un gioco di Pokemon…",
+
+"Mi sono messa alla gogna mediatica, ma giuro che sto rimediando e portarlo nei Gamemas di quest’anno è la prova della mia redenzione.", 
+
+"Ho amato guardare le serie animate ma i giochi mi sembravano sempre ripetitivi e alla lunga non li trovavo più divertenti, mentr il mio unico interesse erano solo le creature carine e coccolose. In questo modo però mi rendo conto di essermi persa tante nozioni e avventure che restano nei ricordi collettivi di tutti voi piccoli nerd all’ascolto, quindi visto che non è mai troppo tardi recupererò tante avventure nel mio percorso verso i ‘30.",
+
+"Riconosco però una cosa ai giochi dei pokemon, le musiche stratosferiche che anche io che non ho giocato molto riconosco e ascolto felicemente in macchina, e mi riportano in mondi pieni di pericoli ma con il desiderio di affrontare ogni avventura.",
+
+"Spero che questa piccola perla vi sia piaciuta e mi auguro che ora chi non lo ha giocato come me lo metta immediatamente in wish list!",
+
+"Grazie e buoni Gamemas!",
+      
+"Pokemon Platino: 2008 - RPG - piattaforme: nintendo DS - sviluppato da Game Freak e pubblicato da Nintendo."    ]
   },
   5: {
-    titolo: "Si comincia!",
+    titolo: "Passiamo a Wii con la scimmia più famosa di nintendo",
     immagine: "img/giorni/05.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/pPaUXrIsywE",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Se dovessi scegliere un personaggio famoso di Nintendo, molto forte e con diversi giochi con il suo nome di certo non sceglierei Donkey Kong, e infatto ci saranno altri giochi con quel personaggio in questi Gamemas, però è anche vero che questo evento annuale l’ho pensato sia per intrattenere voi sia per scoprire videogiochi, ed effettivamente non ho mai giocato un gioco dove il protagonista era Donkey Kong.", 
+
+"Natale sarebbe stato un momento perfetto per portare in famiglia un platform come questo e chi sono io per tirarmi indietro dalla sfida e cercare di non perdere la vita dopo 3 minuti di gioco ? Sono consapevolmente una delulu nei videogiochi, mi piace evidentemente infilarmi in cose che sono più grandi di me, ma devo dire che i platform sono il genere di giochi che prediligo e quando ho visto questo titolo sullo scaffale non ho potuto che prendere in mano la mia Wii e iniziare a saltare come una scimmia.",
+
+"Donkey Kong è sicuramente uno dei giochi perfetti da recuperare con dei bambini e per chi ama i platform e non disdegna i titoli in base ai personaggi, le musiche e le ambientazioni ovviamente sono sempre molto belle e forse è la sicurezza a cui mi sono aggrappata per iniziare a giocarlo.",
+
+"Spero che questo primo titolo di Wii vi abbia raffiorato bei ricordi e vi abbia fatto venire voglia di tirare fuori la console per rigiocare con lei nelle vacanze di Natale.",
+
+"Grazie e buoni Gamemas !",
+
+"Donkey Kong Country Returns: 2010 - platform - piattaforme: Wii - sviluppato da Retro Studios e pubblicato da Nintendo."
     ]
   },
   6: {
