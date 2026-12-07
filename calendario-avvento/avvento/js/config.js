@@ -113,25 +113,43 @@ const GIORNI = {
     ]
   },
   6: {
-    titolo: "Si comincia!",
+    titolo: "Wii Sport Resort!",
     immagine: "img/giorni/06.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/Tb1FGSggfvs",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buon giorno stelline! Oggi vi porto uno dei giochi più giocati nella storia di Wii e che quest’anno ha trovato un seguito nella sorella minore switch 2, sto parlando di Wii Sport Resort, un gioco importante per la salute e causa di polsi doloranti.", 
+
+"Credo che fosse uno dei primi giochi se non il gioco in dotazione con la console che ricevetti per la cresima, e piccolo aneddoto la mia Wii aveva un nome… Babbà al Rum. Non so se questo a livello psicologico voleva dire qualcosa di interessante per i risvolti futuri, sta di fatto che per i primi anni questa console ha messo d’accordo tutta la mia famiaglia sui videogiochi. Anche dal video gameplay si percepisce che Wii sport resort non lo giocavo da sola e a volte ero proprio quella seduta sul divano a guardare mio padre e mia sorella sfidarsi a colpi di nunchuk.", 
+
+"Quelli sì che erano bei tempi…",
+
+"Questo videogioco mi ha insegnato quanto fosse importante condividere le passioni con chi vivevo quotidianamente, anche se poi i miei gusti in termini di genere videoludico sono cambiati so che se chiedessi a mio papà una sfida a bowling su Wii Sport Resort non si tirerebbe indietro, anche solo per ritrovare le emozioni che vivevamo anni fa.",
+
+"Spero che questa casellina vi abbia fatto venire voglia di sfidare qualche vostro vecchio amico o parente e che per natale possiate organizzare una sfita con Wii.",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   7: {
-    titolo: "Si comincia!",
+    titolo: "Preparate i motori con MArio Kart per Wii!",
     immagine: "img/giorni/07.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/h1gWJNOrvBo",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno Stelline! Avete preparato i motori per una sfida all’ultimo KART?",
+
+"Oggi rimaniamo ancora su Wii e quindi in casa Nintendo con un titolo che ha fatto litigare amicizie storiche quasi al pari del gioco da tavolo UNO, sto parlando di Mario Kart!", 
+
+"Non ha bisogno di presentazioni questo titolo quindi passerò con il dire che è stato il mio secondo Mario Kart che ho provato, infatti il primo fu quello di Nintendo DS, e devo dire che è anche uno dei miei giochi preferiti di sempre. In realtà io non possedevo questo gioco e potevo solo provarlo a casa di una mia amichetta dell’epoca e praticamente passavamo letteralmente i pomeriggi con il volante in mano.",
+
+"Ad oggi lo trovo il titolo perfetto per serate con amici e feste perchè è quasi impossibile trovare gente che non lo voglia giocare, ci sono le persone competitive che sono al primo posto con qualsiasi difficoltà e poi ci sono le persone come me che stanno infondo alla classifica ad ogni giro ma si divertono un mondo. Con il tempo i titoli sono diventati sempre più grandi, interessanti per le piste e anche per i personaggi giocabili. Non importa quale titolo della serie sia sappi che io accetterò la sfida!",
+
+"Mi sembrano ovvi i motivi per cui vi ho portato Mario Kart per Wii in questi Gamemas, spero solo che in questo modo viv venga voglia di chiamare qualche amico per riprendere il volante in mano e passare una bella serata da party game!",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   8: {
-    titolo: "Si comincia!",
+    titolo: "Un giorno speciale per un titolo speciale: Animal Crossing",
     immagine: "img/giorni/08.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
@@ -140,7 +158,7 @@ const GIORNI = {
     ]
   },
   9: {
-    titolo: "Si comincia!",
+    titolo: "Il gioco che non ti aspettavi ma che ti meritavi",
     immagine: "img/giorni/09.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
@@ -149,7 +167,7 @@ const GIORNI = {
     ]
   },
   10: {
-    titolo: "Si comincia!",
+    titolo: "Rachet e Clanck ",
     immagine: "img/giorni/10.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
@@ -158,7 +176,7 @@ const GIORNI = {
     ]
   },
   11: {
-    titolo: "Si comincia!",
+    titolo: "Un gioco Leco non può mancare: Lego Batman 2",
     immagine: "img/giorni/11.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
@@ -167,7 +185,7 @@ const GIORNI = {
     ]
   },
   12: {
-    titolo: "Si comincia!",
+    titolo: "",
     immagine: "img/giorni/12.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
