@@ -153,8 +153,21 @@ const GIORNI = {
     immagine: "img/giorni/08.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno Stelline! Con quale gioco meraviglioso vi ho svegliato questa mattina? Direi IL gioco perfetto per tutti e perfetto per questo periodo… Signore e signori sto parlando di Animal Crossing!",
+
+"Per il giorno dell’Immacolata ho pensato molto se mettere un gioco che facesse tanto rumore o uno a cui io sono particolarmente legata e alla fine quando ho trovato Animal Crossing Let’s go to the City su uno scaffale di un negozio di videogiochi usati ho urlato “ deve essere lui!”. Quindi eccoci qui a scartare un gioco della serie più amata dai cozy gamer dai tempi del Nintendo 64.",
+
+"Personalmente il titolo che vi ho portato non l’ho mai giocato ma ho divorato il titolo precedente per nintendo DS, quindi il video sarà prorpio una prima volta e ammetto che la scusa del calendario l’ho presa per comprare questo titolo e completare la mia collezione di giochi Animal Crossing.", 
+
+"Comprendo che questo non sia un gioco dal gameplay interessante e che non ti fa evolvere in una storia costruita, ma credo che sia uno dei miei giochi preferiti prorpio per la sua calma e la sua ritualità nel portare avanti azioni normalissime. Non è un gioco che pretende, ma un gioco che ti rispetta, che segue i tuoi tempi e che a volte ti insegna ad apprezzare le piccole cose della vita. Tranne le tasse, quelle le odi sia nella vita vera sia in quella virtuale.",
+
+"Negli anni l’evoluzione mi ha accompagnata in diverse fasi della vita e anche oggi sceglierei sempre un titolo di Animal Crossing per spezzare sia momenti quotidiani difficili sia altri titoli più strutturati e complessi. Questo giorno l’ho voluto dedicare a una serie importantissima per la mia crescita videoludica ed è stata rappresentata da un titolo che stranamente non avevo, che ho amato riscoprire e su una console che ancora oggi reputo LA console per famiglie.",
+
+"Questo tiolo è perfetto se volete far approcciare i bambini più piccoli al mondo videoludico, in un mondo virtuale sicuro ma non senza responsabilità, che insegna la ritualità, l’organizzazione e la curiosità nell’esplorare le piccole cose che ci stanno accanto, chiedendoci cos’è una costellazione piuttosto che un fossile trovato in una buca.",
+
+"Spero che voi abbiate giocato ad Animal Crossing let’s go to the City e nel caso contrario lo vogliate recuperare assieme a me!",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   9: {
