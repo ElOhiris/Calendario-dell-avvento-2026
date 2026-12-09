@@ -175,8 +175,15 @@ const GIORNI = {
     immagine: "img/giorni/09.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno stelline! Oggi porto il gioco meme di questa stagione di Gamemas ovvero il videogioco di Shrek terzo, rimanendo sempre in casa Nintendo Wii.",
+
+"Siamo all’ultimo Gamemas su questa console e mi sembrava giusto portare un gioco meme e quale migliore occasione per provare questo titolo. Shrek ha segnato intere generazioni con meme e prese in giro alle classiche favole, creando paradossalmente un mondo con un suo linguaggio che oggi alla sola visione di un frame del film ridiamo.",
+
+"Credo che sia uno dei film che guardo più spesso all’anno, ma non avevo mai provato un gioco che portasse me stessa dentro a quel mondo di creature fatate e easter egg in ogni angolo.",
+
+"Voglio spendere poche parole così che possiate godervi il video, ma se ancora non lo avete giocato questo è il titolo perfetto da regalare se volete far sbellicare dalle risate un nerd millennial o se volete per una volta giocare qualcosa che sa come non prendersi sul serio.",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   10: {
