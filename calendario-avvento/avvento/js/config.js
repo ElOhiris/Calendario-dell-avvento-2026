@@ -151,7 +151,7 @@ const GIORNI = {
   8: {
     titolo: "Un giorno speciale per un titolo speciale: Animal Crossing",
     immagine: "img/giorni/08.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/QKp-HG2UrE0",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Buongiorno Stelline! Con quale gioco meraviglioso vi ho svegliato questa mattina? Direi IL gioco perfetto per tutti e perfetto per questo periodo… Signore e signori sto parlando di Animal Crossing!",
 
@@ -173,7 +173,7 @@ const GIORNI = {
   9: {
     titolo: "Il gioco che non ti aspettavi ma che ti meritavi",
     immagine: "img/giorni/09.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/GR4bDlbfTik",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Buongiorno stelline! Oggi porto il gioco meme di questa stagione di Gamemas ovvero il videogioco di Shrek terzo, rimanendo sempre in casa Nintendo Wii.",
 
@@ -189,7 +189,7 @@ const GIORNI = {
   10: {
     titolo: "Il primo gioco di PS3!",
     immagine: "img/giorni/10.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/KLqOn33bidM",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
       "Buongiorno stelline! Oggi è un giorno di passaggio, da casa Nintendo tornamo a Sony con PlayStation 3 e un titolo che secondo me molti di voi conoscete già, o almeno conoscete la saga, sto parlando di Ratchet e Clank.",
 
@@ -203,12 +203,19 @@ const GIORNI = {
     ]
   },
   11: {
-    titolo: "Un gioco Leco non può mancare: Lego Batman 2",
+    titolo: "Un gioco Lego non può mancare: Lego Batman 2",
     immagine: "img/giorni/11.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/q3JXtA-JTk4",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno Stelline! Come ogni anni praticamente devo portare un videogioco della serie LEGO, prima o poi farò anche un’intero Gamemas dedicato a questo particolare tema. Per la prima volta però ne porto uno coop a tema super eroi!",
+
+"Della serie videogiochi LEGO amo il fatto che oltre alla storia, che spesso è già stata vista su media diversi, vengano integrate meccaniche e interazioni prorpie del concetto di gioco fisico. I lego restano i mattoncini che con la creatività possono trasformarsi in mille cose diverse, pur partendo da una cosa semplicissima. Questo aspetto per me è affascinante in questi titoli, portando il giocatore a esplorare la storia con un livello di creatività molto presente.",
+
+"Purtroppo non sono riuscita a giocare la modalità coop, ma me lo riserverò sicuramente per una prossima partita.",
+
+"Spero che il video vi piaccia e vi faccia tornare la volgia di scopire nuove avventure anche su titoli passati.",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   12: {
