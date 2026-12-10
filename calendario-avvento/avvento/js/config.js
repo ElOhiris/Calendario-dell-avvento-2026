@@ -187,12 +187,19 @@ const GIORNI = {
     ]
   },
   10: {
-    titolo: "Rachet e Clanck ",
+    titolo: "Il primo gioco di PS3!",
     immagine: "img/giorni/10.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno stelline! Oggi è un giorno di passaggio, da casa Nintendo tornamo a Sony con PlayStation 3 e un titolo che secondo me molti di voi conoscete già, o almeno conoscete la saga, sto parlando di Ratchet e Clank.",
+
+"Con Armi di distruzione ho voluto dare il via al nuovo capitolo del nostro percorso che attraversa generazioni videoulidiche e tecniche, un titolo di una serie di giochi che è arrivato fino a PS5 ma che io ho scoperto solo da qualche anno. Non avendo avuto altre console di casa Sony nel corso del tempo mi sono persa diversi titoli e uno di quelli che probabilmente mi sarebbe piaciuto l’ho recuperato grazie a questi Gamemas.",
+
+"Seppur il mio gameplay patre direttamente dall’ultimo salvataggio (il gioco non è mio) mi sono trovata quasi subito pronta ad affrontare le minacce, questo sintomo anche delle meccaniche già presentate da altri giochi dello stesso genere. Quello che cambia sono i personaggi e le ambientazioni, che sono molto gradite agli amanti dello spazio e della fantascienza più tecnologica.",
+
+"Vi lascio al video che rappresenta bene una “mia prima volta” su PS3 e spero che le vostre wish list stiano diventando sempre più lunghe.",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   11: {
