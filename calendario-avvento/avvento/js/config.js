@@ -219,16 +219,23 @@ const GIORNI = {
     ]
   },
   12: {
-    titolo: "",
+    titolo: "Un gioco che ha fatto la storia",
     immagine: "img/giorni/12.jpg",
-    video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    video: "https://youtu.be/LgfXwoWgOxo",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
-      "Buon primo dicembre! Qui va il testo dell'articolo dedicato alla sorpresa di oggi.",
-      "Ogni riga di questa lista diventa un paragrafo."
+      "Buongiorno stelline! Siamo a metà calendario dell’avvento e vi ho portato già diversi titoli che hanno fatto la storia, o meglio la mia personale storia, dei videogiochi e un titolo che mi ha sempre affascinato è Assassin’s Creed, quindi oggi ripercorriamo la storia fino ad arrivare al primissimo Assassin’s Creed con le avventure di Altair.",
+
+"Il primo gioco che ho mai giocato di questa saga è stato il gioco di Ezio, che ho anche portato in live quest’anno, e la cosa che mi ha affascinato di più è stata la ricostruzione storica, non precisa e perfetta, ma immersiva e accogliente. Non mi importava tanto della storia del protagonista, ma di come si intersecava nelle vicende storiche e nei personaggi che anni prima studiavo sui libri di scuola e mi sembravano figure b-dimensionali, mentre qui ho avuto la possibilità di parlare, interagire e conoscere in modo più approfondito il personaggio che nella realtà è stata una persona reale.",
+
+"Non avendo mai recuperato altri giochi, oltre la Ezio collection, ho voluto portare la bellezza di questo gioco nei gamemas di quest’anno, non solo riesumando il primo titolo per PS3, ma domani avrete anche l’assaggio di un’altro titolo che ha portato diversi giocatori a provarlo e rigiocarlo anche di recente.",
+
+"Io spero che Assassin’s Creed sia già tra i giochi giocati e che lo vogliate riscoprire magari con occhi diversi.",
+
+"Grazie e buoni Gamemas!"
     ]
   },
   13: {
-    titolo: "Si comincia!",
+    titolo: "Il ritorno del gioco che ha fatto la storia",
     immagine: "img/giorni/13.jpg",
     video: "",                                  // es. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
     articolo: [
